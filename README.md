@@ -2,9 +2,10 @@
 
 An Android app for IISER Pune students. It keeps your timetable, deadlines, exams, attendance, marks, I-Card and campus contacts in one place, and works offline once it is set up.
 
-Made by Arpit Bhagwat Malode (20241058), BS-MS student. Questions and suggestions: iiserpuneapp@gmail.com
+Made by **Arpit Bhagwat Malode** (20241058), BS-MS student.
+Questions and suggestions: [**iiserpuneapp@gmail.com**](mailto:iiserpuneapp@gmail.com)
 
-This repository is where the app and its timetable updates are published. Download the app only from here.
+This repository is where the app and its timetable updates are published. **Download the app only from here.**
 
 ## What the app does
 
@@ -35,7 +36,7 @@ This repository is where the app and its timetable updates are published. Downlo
 5. Play Protect may show "Play Protect hasn't seen this app before". This appears for every app installed outside the Play Store. Tap **Scan app** (or **More details**, then **Install anyway**). The scan sends the app to Google to check for malware and the message goes away.
 6. Open the app.
 
-If you already have the app, you don't need to uninstall anything. New versions install over the old one and keep all your data.
+If you already have the app, **you don't need to uninstall anything.** New versions install over the old one and keep all your data.
 
 ## First-time setup
 
@@ -58,7 +59,7 @@ To check by hand: More → Updates → Check now.
 
 ## Your data and privacy
 
-Everything you enter stays on your phone. The app has no account, no server and no login of its own, and it does not collect analytics, track you or show ads.
+**Everything you enter stays on your phone.** The app has no account, no server and no login of its own, and it does not collect analytics, track you or show ads.
 
 - Portal passwords, if you save them, are encrypted with an AES-256 key that lives in Android's secure hardware storage on your phone. Nobody else can read them, including the developer and other students. They are never sent anywhere except to the portal you are logging into. The app has no password recovery, so if you forget a password, reset it on the portal itself.
 - Your profile, CV, documents, I-Card and photos are private. They leave your phone only when you tap Share or Export yourself.
@@ -91,7 +92,7 @@ The app does not ask for your camera, location, contacts, SMS, call logs or micr
 
 ### One thing to watch for
 
-Anyone can copy an APK and pass it around, and a modified copy can be installed on a phone that never had the real app. If someone sends you "the IISER app" on WhatsApp or anywhere else, delete it and download it from this page instead. Never type your portal passwords into a copy from anywhere else.
+Anyone can copy an APK and pass it around, and a modified copy can be installed on a phone that never had the real app. If someone sends you "the IISER app" on WhatsApp or anywhere else, **delete it and download it from this page instead.** **Never type your portal passwords into a copy from anywhere else.**
 
 To check that your copy is genuine, its signing certificate SHA-256 fingerprint is:
 
@@ -118,13 +119,13 @@ Phones that already have the app keep working. If the app isn't registered by th
 ## Common questions
 
 **Play Protect says "App blocked to protect your device". What do I do?**
-Don't try to get around it. Send a screenshot to iiserpuneapp@gmail.com.
+Don't try to get around it. Send a screenshot to [**iiserpuneapp@gmail.com**](mailto:iiserpuneapp@gmail.com).
 
 **The timetable says class times are not released yet.**
 The institute hasn't published the timetable for the new semester. The app updates by itself once the timetable is posted here.
 
 **I don't see my course.**
-Check My Courses. If the course is missing from the list, email us with its code.
+Check My Courses. If the course is missing from the list, email [**iiserpuneapp@gmail.com**](mailto:iiserpuneapp@gmail.com) with its code.
 
 **A free room shown in the app is locked.**
 Free rooms are worked out from the official timetable. Extra classes, events and locked doors don't appear in it.
@@ -134,4 +135,8 @@ Only for updates and the portals. Your timetable, deadlines, marks and everythin
 
 ## Feedback
 
-Found a bug or have an idea? Email iiserpuneapp@gmail.com, or use Settings → Suggestion & Feedback in the app.
+Found a bug or have an idea? Email [**iiserpuneapp@gmail.com**](mailto:iiserpuneapp@gmail.com), or use Settings → Suggestion & Feedback in the app.
+
+---
+
+App by **Arpit Bhagwat Malode** · [**iiserpuneapp@gmail.com**](mailto:iiserpuneapp@gmail.com)
